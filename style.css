@@ -1,0 +1,477 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background-image: url("images/pic2.jpg");
+    background-size: cover;        
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed;  
+
+    /* background:#f5f7fa; */
+     /* background:rgb(225, 183, 183);  */
+     
+    color:#333;
+    display:flex;
+}
+
+/* ==========================
+SIDEBAR
+========================== */
+
+.sidebar{
+    width:270px;
+    height:100vh;
+    position:fixed;
+    left:0;
+    top:0;
+    background:#351f2f;
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+    overflow:auto;
+}
+
+.profile{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    margin-bottom:20px;
+}
+
+.sidebar h1{
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+.role{
+    font-size:17px;
+    color:#f1f1f1;
+    margin-bottom:35px;
+}
+
+#aa{
+    /* background-color: #817f83e2; */
+    background-color: rgba(126, 92, 165, 0.458);
+    border-radius: 10px;
+    height: 100px;
+    /* padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-top: 10px; */
+
+}
+.sidebar nav ul{
+    list-style:none;
+}
+
+.sidebar nav ul li{
+    margin:18px 0;
+}
+
+.sidebar nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    display:block;
+    padding:12px;
+    border-radius:6px;
+    transition:.4s;
+}
+
+.sidebar nav ul li a:hover{
+    background:white;
+    color:#8B3A3A;
+    
+}
+
+/* ==========================
+MAIN
+========================== */
+
+main{
+    margin-left:290px;
+    width:calc(100% - 290px);
+}
+
+/* ==========================
+SECTION
+========================== */
+
+section{
+    padding:70px 60px;
+}
+
+section h2{
+    font-size:34px;
+    margin-bottom:10px;
+    /* color:#8B3A3A; */
+    color: rgb(28, 8, 28);
+}
+
+hr{
+    width:90px;
+    height:4px;
+    /* background:#8B3A3A; */
+    background: rgb(28, 8, 28);
+    border:none;
+    margin-bottom:35px;
+}
+
+/* ==========================
+HERO
+========================== */
+
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(rgba(0,0,0,.65),
+    rgba(0,0,0,.65)),
+    url(images/background.jpg);
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero-text{
+    max-width:650px;
+}
+
+.hero h3{
+    font-size:25px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin:15px 0;
+}
+
+.hero h2{
+    color:#ffd369;
+    margin-bottom:25px;
+}
+
+.hero p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+/* ==========================
+BUTTONS
+========================== */
+
+.btn,
+.btn2{
+
+    display:inline-block;
+    padding:14px 28px;
+    text-decoration:none;
+    margin-right:15px;
+    border-radius:30px;
+    transition:.4s;
+    font-weight:600;
+}
+
+.btn{
+    /* background:#8B3A3A; */
+    background: rgb(28, 8, 28);
+    color:white;
+}
+
+.btn:hover{
+    background:white;
+    color:#8B3A3A;
+}
+
+.btn2{
+     background: rgb(28, 8, 28);
+    color:white;
+}
+
+.btn2:hover{
+    background:#8B3A3A;
+    color:white;
+}
+
+/* ==========================
+ABOUT
+========================== */
+
+.about p{
+    font-size:17px;
+    line-height:1.8;
+    margin-bottom:18px;
+}
+
+blockquote{
+    background:#fff;
+    border-left:5px solid #8B3A3A;
+    padding:20px;
+    margin-top:25px;
+    font-style:italic;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+/* ==========================
+TABLE
+========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th{
+    /* background:#8B3A3A;/ */
+    background: rgb(28, 8, 28);
+    color:white;
+    padding:16px;
+}
+
+table td{
+    padding:16px;
+    border:1px solid #ddd;
+}
+
+table tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+table tr:hover{
+    background:#ececec;
+}
+
+/* ==========================
+SKILLS
+========================== */
+
+.skill-box{
+    background:white;
+    margin-bottom:25px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.skill-box h3{
+    /* color:#8B3A3A; */
+    color: rgb(28, 8, 28);
+    margin-bottom:15px;
+}
+
+.skill-box ul{
+    padding-left:20px;
+}
+
+.skill-box li{
+    margin-bottom:8px;
+}
+
+/* ==========================
+PROJECTS
+========================== */
+
+.project{
+
+    background:white;
+    margin-bottom:30px;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 18px rgba(0,0,0,.12);
+    transition:.4s;
+}
+
+.project:hover{
+
+    transform:translateY(-8px);
+}
+
+.project h3{
+    /* color:#8B3A3A; */
+    color: rgb(28, 8, 28);
+    margin-bottom:15px;
+}
+
+.project p{
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+.project ul,
+.project ol{
+
+    padding-left:25px;
+}
+
+.project li{
+
+    margin-bottom:8px;
+}
+
+/* ==========================
+INTERNSHIP
+========================== */
+
+#internship p{
+
+    font-size:17px;
+    line-height:1.8;
+}
+
+/* ==========================
+CERTIFICATIONS
+========================== */
+
+#certifications ul{
+
+    padding-left:25px;
+}
+
+#certifications li{
+
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+/* ==========================
+FORM
+========================== */
+
+form{
+
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+
+    margin-top:15px;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+input,
+textarea{
+
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    outline:none;
+    font-size:16px;
+}
+
+textarea{
+
+    resize:none;
+}
+
+input[type="submit"]{
+
+    margin-top:25px;
+    /* background:#8B3A3A; */
+    background: rgb(28, 8, 28);
+    color:white;
+    border:none;
+    cursor:pointer;
+    transition:.4s;
+}
+
+input[type="submit"]:hover{
+
+    background:#f663d1;
+}
+
+address{
+
+    margin-top:35px;
+    line-height:2;
+    font-style:normal;
+}
+
+/* ==========================
+FOOTER
+========================== */
+
+footer{
+
+    text-align:center;
+    padding:30px;
+    background:#8B3A3A;
+    background: rgb(28, 8, 28);
+    color:white;
+}
+
+/* ==========================
+SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#8B3A3A;
+}
+
+::-webkit-scrollbar-track{
+    background:#ddd;
+}
+
+/* ==========================
+RESPONSIVE
+========================== */
+
+@media(max-width:900px){
+
+.sidebar{
+
+    position:relative;
+    width:100%;
+    height:auto;
+}
+
+main{
+
+    margin-left:0;
+    width:100%;
+}
+
+.hero{
+
+    height:auto;
+    padding:80px 20px;
+}
+
+.hero h1{
+
+    font-size:42px;
+}
+
+section{
+
+    padding:50px 25px;
+}
+
+table{
+
+    display:block;
+    overflow-x:auto;
+}
+}
